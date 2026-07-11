@@ -1,3 +1,7 @@
+# Generated with the AI assistant Claude (Anthropic).
+# Repeats the processing steps of radar.m in Python and creates the figures and GIFs in figures/.
+# Usage: python radar_figures.py m_data figures
+
 import os
 import sys
 
